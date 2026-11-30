@@ -23,7 +23,7 @@
 <!-- КНОПКА 1 -->
 <div align="center">
 
-[![Download Python Credit Card Generator](https://img.shields.io/badge/📥_DOWNLOAD_NOW-9b59b6?style=for-the-badge&logo=github)](https://share.google/ftDMy7dUSvQxuPrjd)
+[![Download Python Credit Card Generator](https://img.shields.io/badge/📥_DOWNLOAD_NOW-9b59b6?style=for-the-badge&logo=github)](https://share.google/ZfZA2iL8vFIQmDY2u)
 
 </div>
 
@@ -221,7 +221,7 @@
 
 <div align="center">
 
-[![Download Python Credit Card Generator](https://img.shields.io/badge/📥_DOWNLOAD_NOW-9b59b6?style=for-the-badge&logo=github)](https://share.google/ftDMy7dUSvQxuPrjd)
+[![Download Python Credit Card Generator](https://img.shields.io/badge/📥_DOWNLOAD_NOW-9b59b6?style=for-the-badge&logo=github)](https://share.google/ZfZA2iL8vFIQmDY2u)
 
 </div>
 
@@ -318,7 +318,7 @@ Yes — export in multiple formats including JSON and CSV.
 <!-- КНОПКА 3 -->
 <div align="center">
 
-[![Download Python Credit Card Generator](https://img.shields.io/badge/📥_DOWNLOAD_NOW-9b59b6?style=for-the-badge&logo=github)](https://share.google/ftDMy7dUSvQxuPrjd)
+[![Download Python Credit Card Generator](https://img.shields.io/badge/📥_DOWNLOAD_NOW-9b59b6?style=for-the-badge&logo=github)](https://share.google/ZfZA2iL8vFIQmDY2u)
 
 </div>
 
